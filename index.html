@@ -1,125 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
-    <link type = text/css rel="stylesheet" href="style.css" charset="utf-8"/>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono&display=swap" rel="stylesheet">
-
-    <style type="text/css">
-        body {
-            font-family: 'Press Start 2P', system-ui;
-        }
-    </style>
+    <link type="text/css" rel="stylesheet" href="style.css" charset="utf-8"/>
+    <link rel="icon" href="img/icon.png">
 
     <title>Dan-Ha Le</title>
 </head>
 <body>
-  <div id ="content-wrapper">
+  <div id="content-wrapper">
 
     <!--Header-->
-    <div class = "typewriter">
-        <div id = "header">
+    <header class="typewriter">
+        <div id="header">
+            <img class="site-icon" src="img/icon.png" alt="Dan-Ha's icon">
+            <!-- <div class="site-icon placeholder" aria-hidden="true">icon</div> -->
+
             <h2>Hello hello! Welcome to my website ˗ˏˋ ★ ˎˊ˗</h2>
             <h1>Dan-Ha Le</h1>
             <h2>Science and Technology Studies, Social Informatics, Time Being</h2>
         </div>
-    </div>
-    
-    <!--About me-->
-    <div class = "container"> 
-        <div class = "pixel"><a href = #about><p>About me</p></a></div>
-        <div class = "pixel"><a href = #research><p>Research</p></a></div>
-        <!-- <div class = "pixel"><a href = #projects><p>Projects</p></a></div> -->
-        <div class = "pixel"><a href = #fun><p>Fun</p></a></div>
-    </div>    
-    <!-- <div id = "updates">
+    </header>
+
+    <!--Nav-->
+    <!-- <nav class="container">
+        <div class="pixel"><a href="#about"><p>About me</p></a></div>
+        <div class="pixel"><a href="#research"><p>Research</p></a></div>
+        <div class="pixel"><a href="#fun"><p>Fun</p></a></div>
+    </nav> -->
+
+    <!-- <div id="updates">
         <h1>> UPDATES</h1>
         <p> Fall 2024: I've been accepted to Oberlin College Politics Department's Honors Program, and will be doing research on Amazon Mechanical Turk workers in the Global South under the mentorship of Professor Marc Blecher. This project is funded by the Jere Bruner Research Grant.  </p>
         <p> Of similar importance, I've reached 75% Steam Achievements for Vampire Survivors as of July, 2024.</p>
     </div> -->
-    <div id = "about">
+
+    <!--About me-->
+    <section id="about">
         <h1>> ABOUT ME</h1>
-        <p>I'm a first year PhD student at University of Texas at Austin's School of Information. I am grateful to be co-advised by Dr. Brian McInnis and Dr. Angela D. R. Smith. My curiosity lies in understanding how labor, creativity, and culture are being re-configured within technocapitalism and by what forces. Scroll a little further down to see what I may currently be working on!
-        </p>
 
-        <p> I graduated from Oberlin College with a double-major in Computer Science and Politics. My thesis (High Honors) was about how Amazon Mechanical Turk workers in the Global South precariously navigated and accepted hostile platform infrastructures. Before beginning my PhD program, I was a pre-doc fellow for Professor Emily Q. Wang's lab, conducting research on re-imagining accessible infrastructure for video game development and building community-engaged Computer Science curricula. From these two core experiences, I believe that schools and workplaces, as sites of knowledge and cultural production, are important avenues for propagating social change.
-        </p>
-        </p>
-        <p>In my free time (haha), I read books (strictly fictions), run (but more like frolic), and journal (in my Hobonichi). I love, love cats. </p>
-        </p>
-    </div>
-    
-    <div id = "research">
+        <div class="about-layout">
+
+            <img class = "profile-pic" src="img/profile.jpeg" width = "160" alt="Photo of Dan-Ha Le and their cat, Em">
+            <!-- <figure class="profile-pic">
+                <div class="placeholder" aria-hidden="true">photo</div>
+            </figure> -->
+
+            <div class="about-text">
+                <p>I'm a first year PhD student at University of Texas at Austin's School of Information. I am grateful to be co-advised by Dr. Brian McInnis and Dr. Angela D. R. Smith. My curiosity lies in understanding how labor, creativity, and culture are being re-configured within technocapitalism and by what forces. Scroll a little further down to see what I may currently be working on!</p>
+
+                <p>I graduated from Oberlin College with a double-major in Computer Science and Politics. My thesis (High Honors) was about how Amazon Mechanical Turk workers in the Global South precariously navigated and accepted hostile platform infrastructures. Before beginning my PhD program, I was a pre-doc fellow for Professor Emily Q. Wang's lab, conducting research on re-imagining accessible infrastructure for video game development and building community-engaged Computer Science curricula. From these two core experiences, I believe that schools and workplaces, as sites of knowledge and cultural production, are important avenues for propagating social change.</p>
+
+                <p>In my free time (haha), I read books (strictly fictions), run (but more like frolic), and journal (in my Hobonichi). I love, love cats.</p>
+            </div>
+        </div>
+
+        <!-- SOCIAL LINKS: replace the # placeholders with your real URLs -->
+        <ul class="social-links">
+            <li><a href="#" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <!-- <li><a href="mailto:danha@utexas.edu">Email</a></li> -->
+        </ul>
+    </section>
+
+    <!--Research-->
+    <section id="research">
         <h1>> RESEARCH</h1>
-        
-        <p>These are a few projects that I am excited to be working on! If you would like to connect or chat about research or things of similar sorts -- email me at danha [at] utexas [dot] edu. </p>
 
-        <h3> 1. AI Slop Production on Social Media</h3>
-            <p>This project investigates how AI-generated content is being produced and circulated by freelancers on social media platforms, and how these content creators navigate the affordances and constraints of platform governance. I am particularly interested in the how these creators configure and make sense of their authorship within automated and algorithmically-mediated content production.
-        </p>
+        <p>These are a few projects that I am excited to be working on! If you would like to connect or chat about research or things of similar sorts -- email me at danha [at] utexas [dot] edu.</p>
 
-        <h3> 2. Good Systems: Youth Perceptions of Text-to-Image Generators </h3>
+        <h3>1. AI Slop Production on Social Media</h3>
+        <p>This project investigates how AI-generated content is being produced and circulated by freelancers on social media platforms, and how these content creators navigate the affordances and constraints of platform governance. I am particularly interested in the how these creators configure and make sense of their authorship within automated and algorithmically-mediated content production.</p>
+
+        <h3>2. Good Systems: Youth Perceptions of Text-to-Image Generators</h3>
         <p>Through a series of workshops with K-12 students from Austin public schools, this project explores how youth interactions with text-to-image generators reflect their situated understanding of genAI's impact on their present and future lives.</p>
+    </section>
 
-    </div>
-
-    <!--Projects-->
-<!-- 
-    <div id = "projects">
-        <h1>> PROJECTS </h1>
+    <!--Projects (hidden for now)
+    <section id="projects">
+        <h1>> PROJECTS</h1>
         <div class="flex-container">
-            <div class = "card" >
+            <div class="card">
                 <h1>ScheduPaper</h1>
                 <p><em>Web Design</em></p>
                 <p>A web application that takes in writer's assignment incoming deadline and remaining count, and outputs a projected writing schedule according to their writing speed.</p>
                 <p>Javascript, HTML, CSS</p>
-                <p><a href = "https://github.com/cyborf/ScheduPaper" target = "_blank">Github</a></p>
+                <p><a href="https://github.com/cyborf/ScheduPaper" target="_blank">Github</a></p>
             </div>
-            <div class = "card" >
+            <div class="card">
                 <h1>TutorTots</h1>
                 <p><em>Data Science</em></p>
                 <p>Two data parsers that turns .csv files exported from Wix into readable data for TutorTot's matching algorithm</p>
                 <p>Python</p>
-                <p><a href = "https://github.com/cyborf/TutorTots" target = "_blank">Github</a></p>
+                <p><a href="https://github.com/cyborf/TutorTots" target="_blank">Github</a></p>
             </div>
-            <div class = "card" >
+            <div class="card">
                 <h1>room.exe</h1>
                 <p><em>Game Design</em></p>
                 <p>An immersive VR experience of an eery college dorm room, furnished with low-poly assets, and accompanied by unique noise soundtracks.</p>
                 <p>C#, Unity</p>
             </div>
-            <div class = "card" >
+            <div class="card">
                 <h1>A Museum Odyssey Through Space and Time</h1>
                 <p><em>Game Design</em></p>
-                <p>An interactive two-player  experience to spice up your visit to Oberlin's Allen Memorial Art Museum. Players take on the fictional museum interns travelling into the Allen's artworks to find and rescue their mischievious classmate, Bob Doe.</p>
+                <p>An interactive two-player experience to spice up your visit to Oberlin's Allen Memorial Art Museum. Players take on the fictional museum interns travelling into the Allen's artworks to find and rescue their mischievious classmate, Bob Doe.</p>
                 <p>TypeScript</p>
-                <p><a href = "https://github.com/iago-mendes/museum-game" target = "_blank">Github</a></p>
+                <p><a href="https://github.com/iago-mendes/museum-game" target="_blank">Github</a></p>
             </div>
-            
-          </div>
-        <!--The plan is to create separate page for this, with some previews, but for now they can be all displayed on the main page.-->
-    </div> 
+        </div>
+    </section>
+    -->
 
-    <div id = "fun">
-        <h1>> FUN </h1>
-        <p>I keep a blog (under construction) because I like to write! </p>
-        <p>Checkout my art account at <a style = "color :#000000" href = "https://www.instagram.com/cyborff/" target="_blank">@cyborff</a> on Instagram! I mainly post my Procreate artworks, as well as some gouche and nail arts that I do on the side. Below is a few of my work</p>
+    <!--Fun-->
+    <section id="fun">
+        <h1>> FUN</h1>
+        <p>I keep a blog (under construction) because I like to write!</p>
+        <p>Checkout my art account at <a href="https://www.instagram.com/cyborff/" target="_blank">@cyborff</a> on Instagram! I mainly post my Procreate artworks, as well as some gouche and nail arts that I do on the side. Below is a few of my work.</p>
+
         <div class="flex-container">
-            <div class = "card" >
-                <img src = "img/1.png" style="width:100%">
-            </div>
-            <div class = "card" >
-                <img src = "img/2.png" style="width:100%">
-            </div>
-            <div class = "card" >
-                <img src = "img/3.png" style="width:100%">
-            </div>
-    </div>
+            <div class="card"><img src="img/1.png" alt="Artwork 1"></div>
+            <div class="card"><img src="img/2.png" alt="Artwork 2"></div>
+            <div class="card"><img src="img/3.png" alt="Artwork 3"></div>
+        </div>
+    </section>
 
-    
-
-  </div><!-- .content-wrapper -->
+  </div><!-- #content-wrapper -->
 </body>
 </html>
